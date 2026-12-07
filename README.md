@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-OpenAxia offers a public read‑only API that aggregates detailed specifications, certifications, and usage guidance for a wide range of motor‑driven shading products, including tubular, curtain, blind, and door motors. The service compiles claim‑sourced knowledge from manufacturers, providing developers with reliable data for smart‑home and automation applications. Access is available anonymously with rate‑limited quotas, while free API keys unlock higher limits. Emphasis is placed on proper attribution and data provenance to ensure trustworthy integration.
+OpenAxia provides a public read‑only API delivering detailed data on motors, shading products, manufacturers and certifications. The service aggregates claim‑sourced knowledge about tubular, curtain, blind and door motors, offering product specifications, certifications and usage guidance. Anonymous users receive limited rate‑limited access, while free API keys grant higher quotas. The platform emphasizes attribution and data provenance, supporting developers building smart‑home and automation solutions.
 
 **Areas:** Company · Motors · Automation · Data API · Smart Home
 
@@ -80,12 +80,12 @@ Everything profiled for OpenAxia is published on APIs.io rather than in this rep
 - [OpenAxia Companies API](https://apis.io/apis/openaxia-com/openaxia-com-companies-api/) — The Companies API from OpenAxia — 2 operation(s) for companies.
 - [OpenAxia Compare API](https://apis.io/apis/openaxia-com/openaxia-com-compare-api/) — The Compare API from OpenAxia — 2 operation(s) for compare.
 - [OpenAxia Events API](https://apis.io/apis/openaxia-com/openaxia-com-events-api/) — The Events API from OpenAxia — 2 operation(s) for events.
-- [OpenAxia OpenAxia Public API](https://apis.io/apis/openaxia-com/openaxia-com-openaxia-public-api-api/) — The OpenAxia Public API API from OpenAxia — 1 operation(s) for openaxia public api.
 - [OpenAxia Products API](https://apis.io/apis/openaxia-com/openaxia-com-products-api/) — The Products API from OpenAxia — 3 operation(s) for products.
 - [OpenAxia Replacements API](https://apis.io/apis/openaxia-com/openaxia-com-replacements-api/) — The Replacements API from OpenAxia — 1 operation(s) for replacements.
 - [OpenAxia Series API](https://apis.io/apis/openaxia-com/openaxia-com-series-api/) — The Series API from OpenAxia — 2 operation(s) for series.
 - [OpenAxia Signals API](https://apis.io/apis/openaxia-com/openaxia-com-signals-api/) — The Signals API from OpenAxia — 1 operation(s) for signals.
 - [OpenAxia Spec Templates API](https://apis.io/apis/openaxia-com/openaxia-com-spec-templates-api/) — The Spec Templates API from OpenAxia — 2 operation(s) for spec templates.
+- [OpenAxia OpenAxia Public API](https://apis.io/apis/openaxia-com/openaxia-com-openaxia-public-api-api/) — The OpenAxia Public API API from OpenAxia, for openaxia public api.
 
 ### Published properties
 
@@ -141,6 +141,18 @@ Authentication, trust centre, and vulnerability disclosure.
 - [OpenAxia Authentication](https://apis.io/security/openaxia-com/openaxia-com-authentication/)
 - [OpenAxia Domain Security](https://apis.io/security/openaxia-com/openaxia-com-domain-security/)
 
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [OpenAxia Plans Pricing](https://apis.io/plans/openaxia-com/openaxia-com-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [OpenAxia Rate Limits](https://apis.io/rate-limits/openaxia-com/openaxia-com-rate-limits/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
@@ -151,18 +163,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 40.0** — developing · rubric 0.27.0 · scored 2026-12-06
+**Kin Score 45.8** — developing · rubric 0.30.0 · scored 2026-12-07
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
-| Contract quality | 58.1 |
+| Contract quality | 65.3 |
 | Contract governance | 79.1 |
-| Operational transparency | 0.0 |
+| Operational transparency | 17.1 |
 | Developer ergonomics | 27.9 |
-| Access clarity | 10.5 |
+| Access clarity | 23.8 |
 
-**Agent readiness 43.8** — agent-ready (gated down from agent-native)
+**Agent readiness 48.3** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -172,7 +184,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | documented (partial credit) |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | na |
-| Error Semantics | derived (partial credit) |
+| Error Semantics | verified |
 | OpenAPI Examples | partial |
 | Rate Limit Signal | verified |
 | Event Surface Described | — |
@@ -188,8 +200,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 20.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 14.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/openaxia-com/](https://apis.io/providers/openaxia-com/).
 
