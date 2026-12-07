@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-OpenAxia provides a public read‑only API delivering detailed data on motors, shading products, manufacturers and certifications. The service aggregates claim‑sourced knowledge about tubular, curtain, blind and door motors, offering product specifications, certifications and usage guidance. Anonymous users receive limited rate‑limited access, while free API keys grant higher quotas. The platform emphasizes attribution and data provenance, supporting developers building smart‑home and automation solutions.
+OpenAxia offers a public read‑only API that aggregates detailed specifications, certifications, and usage guidance for a wide range of motor‑driven shading products, including tubular, curtain, blind, and door motors. The service compiles claim‑sourced knowledge from manufacturers, providing developers with reliable data for smart‑home and automation applications. Access is available anonymously with rate‑limited quotas, while free API keys unlock higher limits. Emphasis is placed on proper attribution and data provenance to ensure trustworthy integration.
 
 **Areas:** Company · Motors · Automation · Data API · Smart Home
 
@@ -97,16 +97,30 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [OpenAxia Agentic Access](https://apis.io/agentic-access/openaxia-com/openaxia-com-agentic-access/)
 
-#### JSON Schema (6)
+#### JSON Schema (20)
 
 The data models the API reads and writes.
 
+- [ApiIndex](https://apis.io/schemas/openaxia-com/openaxia-com-api-index/)
 - [ApplicationDetail](https://apis.io/schemas/openaxia-com/openaxia-com-application-detail/)
+- [Certification](https://apis.io/schemas/openaxia-com/openaxia-com-certification/)
+- [ChangeEvent](https://apis.io/schemas/openaxia-com/openaxia-com-change-event/)
+- [CompanyDetail](https://apis.io/schemas/openaxia-com/openaxia-com-company-detail/)
+- [CompanySummary](https://apis.io/schemas/openaxia-com/openaxia-com-company-summary/)
+- [CursorMeta](https://apis.io/schemas/openaxia-com/openaxia-com-cursor-meta/)
+- [DeprecatedIdentifierMeta](https://apis.io/schemas/openaxia-com/openaxia-com-deprecated-identifier-meta/)
 - [Event](https://apis.io/schemas/openaxia-com/openaxia-com-event/)
+- [ListMeta](https://apis.io/schemas/openaxia-com/openaxia-com-list-meta/)
 - [ProductComparison](https://apis.io/schemas/openaxia-com/openaxia-com-product-comparison/)
 - [ProductDetail](https://apis.io/schemas/openaxia-com/openaxia-com-product-detail/)
 - [ProductSummary](https://apis.io/schemas/openaxia-com/openaxia-com-product-summary/)
 - [ReplacementResult](https://apis.io/schemas/openaxia-com/openaxia-com-replacement-result/)
+- [SeriesDetail](https://apis.io/schemas/openaxia-com/openaxia-com-series-detail/)
+- [SeriesSummary](https://apis.io/schemas/openaxia-com/openaxia-com-series-summary/)
+- [Signal](https://apis.io/schemas/openaxia-com/openaxia-com-signal/)
+- [SpecTemplate](https://apis.io/schemas/openaxia-com/openaxia-com-spec-template/)
+- [SpecTemplateSummary](https://apis.io/schemas/openaxia-com/openaxia-com-spec-template-summary/)
+- [SuccessEnvelope](https://apis.io/schemas/openaxia-com/openaxia-com-success-envelope/)
 
 #### JSON-LD (1)
 
@@ -137,36 +151,36 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 36.4** — thin · rubric 0.28.0 · scored 2026-11-24
+**Kin Score 40.0** — developing · rubric 0.27.0 · scored 2026-12-06
 
 | Facet | Score |
 |---|---|
-| Discoverability | 65.0 |
+| Discoverability | 75.0 |
 | Contract quality | 58.1 |
 | Contract governance | 79.1 |
 | Operational transparency | 0.0 |
-| Developer ergonomics | 21.4 |
-| Access clarity | 8.5 |
+| Developer ergonomics | 27.9 |
+| Access clarity | 10.5 |
 
-**Agent readiness 34.7** — agent-ready
+**Agent readiness 43.8** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | unknown |
-| Reversibility Documented | — |
+| Reversibility Documented | na |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | bearer (partial credit) |
-| Idempotency | — |
+| Idempotency | na |
 | Error Semantics | derived (partial credit) |
 | OpenAPI Examples | partial |
 | Rate Limit Signal | verified |
 | Event Surface Described | — |
-| Agent Skills | — |
+| Agent Skills | unknown |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
-| Dry Run Mode | — |
+| Dry Run Mode | na |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
@@ -175,7 +189,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
 
-**Regulatory alignment 14.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 20.6** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/openaxia-com/](https://apis.io/providers/openaxia-com/).
 
